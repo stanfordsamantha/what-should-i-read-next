@@ -4,7 +4,7 @@ Answer a few questions and get a book recommendation from a 149-book catalog.
 
 - **Five questions:** what form of book (novel, stories or play), which shelf, where it's set, any extras (prize winner, adapted for screen, debut), and an optional favorite author.
 - **A live match card:** it updates after every answer, showing the cover, the blurb and why the book fits, plus three other suggestions.
-- **A reading list:** save the books you want to read. The list stays in your browser on that device.
+- **A bookshelf:** keep a To read shelf and an Already read shelf. You can also add books that aren't in the catalog. Shelved books are left out of the suggestions until you remove them. The shelf is saved in your browser on that device.
 
 It's a single self-contained `index.html` with no build step and no server code.
 
@@ -23,7 +23,7 @@ Then visit <http://localhost:8000>.
 1. Push this repository to GitHub.
 2. Go to **Settings > Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, and save.
-4. The app appears at `https://<your-username>.github.io/<repo-name>/`.
+4. The app appears at `https://<your-username>.github.io/<repo-name>/`. All links in the page are relative, so it works at that address without changes.
 
 ## Files
 
@@ -37,6 +37,7 @@ read-next-*.png     home screen icons; read-next.svg, _base.svg.tmpl and
 book_catalog.json   source catalog
 inject_catalog.py   embeds the catalog into index.html
 restyle.py          one-time theme script (already applied)
+.nojekyll           tells GitHub Pages to serve the files as-is
 ```
 
 ## Updating the catalog
